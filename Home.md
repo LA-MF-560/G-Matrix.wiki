@@ -5,3 +5,9 @@ Well, the basic idea is to create a set of G-force Matrix equipment (system -> h
 This data help better train future talents & staff, handle risk and and and..
 
 All kind of g-force measures / matrix..
+
+Aviation_pilots it's an other story.
+
+
+Ok, I expierence close to Landshut at Autobahn an expierence drive with a 'Ferrari 430 Scuderia - Ferrari red color' back in 201x. We had a strait an uphill drive with accelaration up to 270 - 300km/h. A perfect drive.
+What would a nice to have a G-metrics test ride or expierence at circiut Spa-Francochamps (comparable Spielberg circuit) only during weekdays, when you drive there uphills (starting with 110km/h,..) and when reaching quite the top of the hills breaking downforce (first smooth breaking,..) again with a red-color Ferrari. Or other cars. The G-metrics expierence here and all data recorded. And also a nice expierence drive, never forget each personal limit of G-Forces!!!  
