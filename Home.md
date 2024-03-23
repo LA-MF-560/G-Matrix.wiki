@@ -4,7 +4,7 @@ Well, the basic idea is to create a set of G-force Matrix equipment (system -> h
 
 This data help better train future talents & staff, handle risk and and and..
 
-All kind of g-force measures / matrix..
+All kind of g-force measures (up to 3-dimensional) / matrix..
 
 Aviation_pilots it's an other story.
 
